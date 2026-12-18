@@ -56,7 +56,7 @@
     "fs-extra": "^11.0.0",
     "lodash": "^4.17.21",
     "ping": "^0.4.1",
-    "semver": "^7.5.3",
+    "semver": "^7.8.6",
     "yn": "^4.0.0"
   },
   "devDependencies": {
