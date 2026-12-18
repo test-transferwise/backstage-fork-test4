@@ -38,7 +38,7 @@
     "@yarnpkg/plugin-essentials": "^4.4.0",
     "@yarnpkg/plugin-npm": "patch:@yarnpkg/plugin-npm@npm%3A3.1.0#~/.yarn/patches/@yarnpkg-plugin-npm-npm-3.1.0-6533d0f5a1.patch",
     "@yarnpkg/plugin-pack": "^4.0.1",
-    "semver": "^7.6.0"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@backstage/backend-test-utils": "workspace:^",
